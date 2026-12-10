@@ -1,0 +1,45 @@
+{
+  "kind": "collectionType",
+  "collectionName": "candidates",
+  "info": {
+    "singularName": "candidate",
+    "pluralName": "candidates",
+    "displayName": "Candidate"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "lastName": {
+      "type": "string",
+      "required": true
+    },
+    "firstName": {
+      "type": "string",
+      "required": true,
+      "unique": false
+    },
+    "middleName": {
+      "type": "string",
+      "required": true
+    },
+    "qualification": {
+      "type": "string",
+      "required": true
+    },
+    "specialty": {
+      "type": "string",
+      "required": true
+    },
+    "otherInfo": {
+      "type": "string"
+    },
+    "activityType": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::activity-type.activity-type",
+      "required": true
+    }
+  }
+}
